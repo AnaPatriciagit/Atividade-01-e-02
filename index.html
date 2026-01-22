@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>GTECH 3.0</title>
+</head>
+
+<body>
+    <header>
+        <div class="gtech">
+        <img src="https://lms.iel-ce.org.br/pluginfile.php/1/theme_moove/logo/1764286277/logo.png" alt="logogtech" class="logo">
+        </div>
+
+        <button class="menu-btn" aria-label="Abrir menu">
+<span></span>
+<span></span>
+<span></span>
+        </button>
+
+        <nav class="menu">
+            <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Sobre</a></li>
+            <li><a href="">Cursos</a></li>
+            <li><a href="">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Conheça o GTECH</h2>
+            <p>O Geração Tech é um projeto do Instituto Euvaldo Lodi (IEL) em parceria com o Governo do Estado do Ceará, por meio da Agência de Desenvolvimento do Estado do Ceará (ADECE), que tem como objetivo capacitar jovens e adultos do Ceará para atuarem no mercado de tecnologia.</p>
+        </article>
+        <section>
+            <h3>Cursos</h3>
+            <ul>
+                <li>Front-end</li>
+                <li>Back-End</li>
+                <li>Full-Stack</li>
+                <li>I.a generativa</li>
+            </ul>
+        </section>
+        
+      <section class="aula_inaugural">
+        <h3>Formatura GTECH</h3>
+       <iframe src="https://www.youtube.com/embed/lOAxTBlmcoA" title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+      </section>
+    </main>
+    <footer>
+        <p>© 2025 Todos os direitos reservados</p>
+    </footer>
+    <script>
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector("nav.menu");
+
+menuBtn.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+</script>
+</body>
+</html>
